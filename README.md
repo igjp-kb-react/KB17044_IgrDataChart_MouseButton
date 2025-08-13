@@ -1,0 +1,2 @@
+# KB17044_IgrDataChart_MouseButton
+IgrDataChart - クリックしたデータ要素の情報を取得したい
